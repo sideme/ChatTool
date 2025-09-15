@@ -68,6 +68,10 @@ buck-out/
 .expo/
 web-build/
 
+# Generated native directories (Expo)
+ios/
+android/
+
 # Environment variables
 .env
 .env.local
